@@ -1,4 +1,5 @@
 ## Hi there 👋
+I study at mech eng at UW and love building things in software. Current passion is ml and ai agents. nice to meet you!
 
 <!--
 **ethan-ho4/ethan-ho4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
